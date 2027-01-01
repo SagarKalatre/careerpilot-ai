@@ -1,0 +1,67 @@
+
+# ==============================
+# Environment variables & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Secrets and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# ==============================
+# Java / Maven / Spring Boot
+# ==============================
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# ==============================
+# React / Node.js
+# ==============================
+node_modules/
+dist/
+build/
+.npm/
+*.log
+
+# ==============================
+# IDE
+# ==============================
+.idea/
+.vscode/
+*.iml
+
+# ==============================
+# macOS
+# ==============================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.temp
+tempCodeRunnerFile.java
+
+# ==============================
+# Database backups
+# ==============================
+*.dump
+*.backup
+*.sql.gz
+
+# ==============================
+# Private uploaded files
+# ==============================
+uploads/
+private-storage/
